@@ -7,4 +7,4 @@ Tasks last for the current stage. All players have the same pool of tasks with t
 Click on the tasks list in the sidebar to see what the tasks, how to do them, how they work, etc. in a less cryptic way than you see in game.
 
 ## Restrictions/Conflicts
-Doesn't work with command artifact. The command item reward turns command on, gives you an item (which appears as a command droplet) then turns command off.
+Doesn't work with command artifact. The command item reward turns command on, gives you an item (which appears as a command droplet) then turns command off. It should work fine with command turned on until you get a command reward and it turns it off.
