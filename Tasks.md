@@ -50,7 +50,7 @@ This task is a little broken with the void key. If you start the stage with a ru
 ## Get Low (Multiplayer Only)
 Get to the lowest percent hp. This is health + shield(blue) / fullCombinedHealth. So it ignores barrier(gold). Evaluated when you leave the stage. Player who reached the lowest health is the winner. If you die, you are disqualified. Even if all other players die, you need to get to the end to get the reward. It is not given out early like some other tasks.
 
-## Get Lucky (Multiplayer Only)
+## Get Lucky
 When you leave the stage, a random player is chosen to win this task.
 
 Solo: You have a 1 in 4 chance of winning this task.
