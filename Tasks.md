@@ -3,7 +3,7 @@
 ## Air Kills
 Get 3 kills while in the air. Kill count resets when you hit the ground so you need to get all 3 kills in one jump.
 
-## Baby Drone (Multiplayer Only)
+## Baby Drone
 A baby drone is spawned for you. It starts at 1hp. Keep it alive until you leave the stage to get the reward. Multiple players can get the reward. Get the reward early if all other players' drones die and yours is the last left alive.
 
 ## Biggest Hit (Multiplayer Only)
@@ -35,7 +35,7 @@ Whomever is farthest away from where they spawned after 20 seconds is the winner
 ## Few Elites
 You need to kill the boss before you kill 10 elites. Evaluated when the teleporter boss dies. Players have an individual elites killed count so multiple players can get the reward.
 
-This is the solo version of Fewest Elites (but this also works in multiplayer). It's not in the latest build yet.
+This is the solo version of Fewest Elites (but this also works in multiplayer).
 
 ## Fewest Elites (Multiplayer Only)
 At the end of the stage, whomever killed the fewest elites gets the reward. Evaluated when you leave the stage. 
@@ -53,7 +53,7 @@ Get to the lowest percent hp. This is health + shield(blue) / fullCombinedHealth
 ## Get Lucky (Multiplayer Only)
 When you leave the stage, a random player is chosen to win this task.
 
-Solo: You have a 1 in 4 chance of winning this task. Not in the latest build yet.
+Solo: You have a 1 in 4 chance of winning this task.
 
 ## Healing Item
 Be the first to pick up a healing item. Completing a task and having an item inserted directly into your inventory also works. A healing item is an item tagged with ItemTag.Healing so it might be an item that gives you a shield or more max hp. I don't have a full list, but it's generally items that would be found in a healing chest.
@@ -85,10 +85,10 @@ Get the most kills with a Preon Accumulator. Evaluated when you leave the stage.
 ## Quick Draw
 Kill an enemy within 3s of it spawning.
 
-## Start Teleporter (Multiplayer Only)
+## Start Teleporter
 Be the one to start the teleporter and spawn the boss.
 
-Solo: Activate the teleporter within 1 minute of the stage starting. Not in the latest build yet.
+Solo: Activate the teleporter within 1 minute of the stage starting.
 
 ## Stay in Air
 Stay in the air for 3 seconds. The time goes up with difficulty coefficient. So you need more movement items later in the game to be able to complete this.
