@@ -9,4 +9,4 @@ Click on the tasks list in the sidebar to see what the tasks, how to do them, ho
 ## Restrictions/Conflicts
 Doesn't work with command artifact. The command item reward turns command on, gives you an item (which appears as a command droplet) then turns command off. It should work fine with command turned on until you get a command reward and it turns it off.
 
-17 tasks are available in solo play. 23 are available in multiplayer.
+17 tasks are available in solo play. 26 are available in multiplayer.
